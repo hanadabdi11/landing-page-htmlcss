@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nav animation</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        background: #222;
+      }
+      nav {
+        position: relative;
+        width: 524px;
+        height: 50px;
+        background: #333;
+        border-radius: 10px;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+      }
+      nav a {
+        position: relative;
+        color: #fff;
+        text-decoration: none;
+        font-size: 1em;
+        font-weight: bold;
+        z-index: 1;
+        display: inline-block;
+      }
+      nav span {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 90px;
+        height: 100%;
+        background: linear-gradient(45deg, #8800ff, #00ff73);
+        border-radius: 10px;
+        transition: 0.5s ease;
+        z-index: 0;
+      }
+
+      nav a:nth-child(1):hover ~ span {
+        left: 0;
+      }
+      nav a:nth-child(2):hover ~ span {
+        left: 105px;
+      }
+      nav a:nth-child(3):hover ~ span {
+        left: 210px;
+      }
+      nav a:nth-child(4):hover ~ span {
+        left: 311px;
+      }
+      nav a:nth-child(5):hover ~ span {
+        left: 422px;
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Home</a>
+      <a href="#">Home</a>
+      <a href="#">Home</a>
+      <a href="#">Home</a>
+      <span></span>
+    </nav>
+  </body>
+</html>
